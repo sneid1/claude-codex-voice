@@ -1,0 +1,20 @@
+{
+  "voice": "af_heart",
+  "speed": 1.2,
+  "send_after": 2.0,
+  "reply_length": "normal",
+  "words": [
+    "Claude",
+    "Codex",
+    "Opus",
+    "Sonnet",
+    "Haiku",
+    "subagent",
+    "worktree",
+    "commit",
+    "push"
+  ],
+  "heard_as": {
+    "cloud code": "claude code"
+  }
+}

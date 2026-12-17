@@ -1,0 +1,16 @@
+# made by the installer or while running
+.venv/
+models/
+settings.json
+chat.json
+sent.json
+voice.log*
+__pycache__/
+HOOKS.md
+unheard.json
+settings.tmp
+sent.tmp
+unheard.tmp
+phone.key
+phone-qr.png
+uploads/
